@@ -2,9 +2,7 @@
 
 Optional CertPepper content pack.
 
-## Use
+## Status
 
-```bash
-uv pip install -e ../cert-pepper-content-alabama-permit
-uv run cert-pepper ingest --content alabama-permit
-```
+This pack is a skeleton. It does not currently ship authored content or register
+a CertPepper content-pack entry point.
